@@ -4,7 +4,7 @@
 
 Hi, I’m Milind
 
-I'm currently building a software-defined defense company in India.
+I'm currently building a defense tech company in India.
 
 Also I hate it when PCBs come in with bugs that need revisions, so I made an incredible PCB reviewer at TryCopper.App to fix that.
 
